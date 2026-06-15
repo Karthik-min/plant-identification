@@ -1,0 +1,11 @@
+mkdir Amla
+mkdir Avacado
+mkdir Gauva
+mkdir Lemon
+mkdir Mango
+mkdir Sapota
+mkdir Pomegranate
+mkdir Pappaya
+mkdir Jasmine
+mkdir Hibiscus
+mkdir Nithyapushpa

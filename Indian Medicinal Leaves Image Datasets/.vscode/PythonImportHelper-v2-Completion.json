@@ -1,0 +1,462 @@
+[
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "Input",
+        "importPath": "keras.layers",
+        "description": "keras.layers",
+        "isExtraImport": true,
+        "detail": "keras.layers",
+        "documentation": {}
+    },
+    {
+        "label": "Flatten",
+        "importPath": "keras.layers",
+        "description": "keras.layers",
+        "isExtraImport": true,
+        "detail": "keras.layers",
+        "documentation": {}
+    },
+    {
+        "label": "Dense",
+        "importPath": "keras.layers",
+        "description": "keras.layers",
+        "isExtraImport": true,
+        "detail": "keras.layers",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "keras.models",
+        "description": "keras.models",
+        "isExtraImport": true,
+        "detail": "keras.models",
+        "documentation": {}
+    },
+    {
+        "label": "load_model",
+        "importPath": "keras.models",
+        "description": "keras.models",
+        "isExtraImport": true,
+        "detail": "keras.models",
+        "documentation": {}
+    },
+    {
+        "label": "VGG16",
+        "importPath": "keras.applications.vgg16",
+        "description": "keras.applications.vgg16",
+        "isExtraImport": true,
+        "detail": "keras.applications.vgg16",
+        "documentation": {}
+    },
+    {
+        "label": "ImageDataGenerator",
+        "importPath": "keras.preprocessing.image",
+        "description": "keras.preprocessing.image",
+        "isExtraImport": true,
+        "detail": "keras.preprocessing.image",
+        "documentation": {}
+    },
+    {
+        "label": "glob",
+        "importPath": "glob",
+        "description": "glob",
+        "isExtraImport": true,
+        "detail": "glob",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "ModelCheckpoint",
+        "importPath": "keras.callbacks",
+        "description": "keras.callbacks",
+        "isExtraImport": true,
+        "detail": "keras.callbacks",
+        "documentation": {}
+    },
+    {
+        "label": "tkinter",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "filedialog",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "Label",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "Button",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "Text",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "ImageTk",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "load_img",
+        "importPath": "tensorflow.keras.utils",
+        "description": "tensorflow.keras.utils",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.utils",
+        "documentation": {}
+    },
+    {
+        "label": "img_to_array",
+        "importPath": "tensorflow.keras.utils",
+        "description": "tensorflow.keras.utils",
+        "isExtraImport": true,
+        "detail": "tensorflow.keras.utils",
+        "documentation": {}
+    },
+    {
+        "label": "train_path",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "train_path = 'Medicinal plant dataset'\n# Get the list of folder names (labels) in the train directory\nclass_labels = sorted(os.listdir(train_path))\n# Create a mapping of class labels to indices\nclass_mapping = {label: idx for idx, label in enumerate(class_labels)}\n# Save the mapping to a JSON file\nwith open('class_mapping.json', 'w') as f:\n    json.dump(class_mapping, f)\nprint(\"Class mapping saved successfully!\")\nprint(class_mapping)",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "class_labels",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "class_labels = sorted(os.listdir(train_path))\n# Create a mapping of class labels to indices\nclass_mapping = {label: idx for idx, label in enumerate(class_labels)}\n# Save the mapping to a JSON file\nwith open('class_mapping.json', 'w') as f:\n    json.dump(class_mapping, f)\nprint(\"Class mapping saved successfully!\")\nprint(class_mapping)\n# re-size all the images to this\nIMAGE_SIZE = [224, 224]",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "class_mapping",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "class_mapping = {label: idx for idx, label in enumerate(class_labels)}\n# Save the mapping to a JSON file\nwith open('class_mapping.json', 'w') as f:\n    json.dump(class_mapping, f)\nprint(\"Class mapping saved successfully!\")\nprint(class_mapping)\n# re-size all the images to this\nIMAGE_SIZE = [224, 224]\ntargetsize = (224, 224)\ntrain_path = 'Medicinal plant dataset'",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "IMAGE_SIZE",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "IMAGE_SIZE = [224, 224]\ntargetsize = (224, 224)\ntrain_path = 'Medicinal plant dataset'\nvalid_path = 'Medicinal plant dataset'\n# Import the Vgg 16 library as shown below and add preprocessing layer to the front of VGG\n# Here we will be using imagenet weights\nvgg = VGG16(input_shape=IMAGE_SIZE + [3], weights='imagenet', include_top=False)\n# don't train existing weights\nfor layer in vgg.layers:\n    layer.trainable = False",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "targetsize",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "targetsize = (224, 224)\ntrain_path = 'Medicinal plant dataset'\nvalid_path = 'Medicinal plant dataset'\n# Import the Vgg 16 library as shown below and add preprocessing layer to the front of VGG\n# Here we will be using imagenet weights\nvgg = VGG16(input_shape=IMAGE_SIZE + [3], weights='imagenet', include_top=False)\n# don't train existing weights\nfor layer in vgg.layers:\n    layer.trainable = False\n# useful for getting number of output classes",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "train_path",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "train_path = 'Medicinal plant dataset'\nvalid_path = 'Medicinal plant dataset'\n# Import the Vgg 16 library as shown below and add preprocessing layer to the front of VGG\n# Here we will be using imagenet weights\nvgg = VGG16(input_shape=IMAGE_SIZE + [3], weights='imagenet', include_top=False)\n# don't train existing weights\nfor layer in vgg.layers:\n    layer.trainable = False\n# useful for getting number of output classes\nfolders = glob('Medicinal plant dataset/*')",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "valid_path",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "valid_path = 'Medicinal plant dataset'\n# Import the Vgg 16 library as shown below and add preprocessing layer to the front of VGG\n# Here we will be using imagenet weights\nvgg = VGG16(input_shape=IMAGE_SIZE + [3], weights='imagenet', include_top=False)\n# don't train existing weights\nfor layer in vgg.layers:\n    layer.trainable = False\n# useful for getting number of output classes\nfolders = glob('Medicinal plant dataset/*')\nprint(\"Dataset Loaded\")",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "vgg",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "vgg = VGG16(input_shape=IMAGE_SIZE + [3], weights='imagenet', include_top=False)\n# don't train existing weights\nfor layer in vgg.layers:\n    layer.trainable = False\n# useful for getting number of output classes\nfolders = glob('Medicinal plant dataset/*')\nprint(\"Dataset Loaded\")\n# our layers - you can add more if you want\nx = Flatten()(vgg.output)\nprediction = Dense(len(folders), activation='softmax')(x)",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "folders",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "folders = glob('Medicinal plant dataset/*')\nprint(\"Dataset Loaded\")\n# our layers - you can add more if you want\nx = Flatten()(vgg.output)\nprediction = Dense(len(folders), activation='softmax')(x)\n# create a model object\nmodel = Model(inputs=vgg.input, outputs=prediction)\n# view the structure of the model\nmodel.summary()\n# tell the model what cost and optimization method to use",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "x",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "x = Flatten()(vgg.output)\nprediction = Dense(len(folders), activation='softmax')(x)\n# create a model object\nmodel = Model(inputs=vgg.input, outputs=prediction)\n# view the structure of the model\nmodel.summary()\n# tell the model what cost and optimization method to use\nmodel.compile(\n    loss='categorical_crossentropy',\n    optimizer='adam',",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "prediction",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "prediction = Dense(len(folders), activation='softmax')(x)\n# create a model object\nmodel = Model(inputs=vgg.input, outputs=prediction)\n# view the structure of the model\nmodel.summary()\n# tell the model what cost and optimization method to use\nmodel.compile(\n    loss='categorical_crossentropy',\n    optimizer='adam',\n    metrics=['accuracy']",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "model = Model(inputs=vgg.input, outputs=prediction)\n# view the structure of the model\nmodel.summary()\n# tell the model what cost and optimization method to use\nmodel.compile(\n    loss='categorical_crossentropy',\n    optimizer='adam',\n    metrics=['accuracy']\n)\n# Use the Image Data Generator to import the images from the dataset",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "train_datagen",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "train_datagen = ImageDataGenerator(rescale=1./255,\n                                   shear_range=0.2,\n                                   zoom_range=0.2,\n                                   horizontal_flip=True)\ntest_datagen = ImageDataGenerator(rescale=1./255)\n# Make sure you provide the same target size as initialized for the image size\ntraining_set = train_datagen.flow_from_directory(train_path,\n                                                 target_size=targetsize,\n                                                 batch_size=32,\n                                                 class_mode='categorical')",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "test_datagen",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "test_datagen = ImageDataGenerator(rescale=1./255)\n# Make sure you provide the same target size as initialized for the image size\ntraining_set = train_datagen.flow_from_directory(train_path,\n                                                 target_size=targetsize,\n                                                 batch_size=32,\n                                                 class_mode='categorical')\ntest_set = test_datagen.flow_from_directory(valid_path,\n                                            target_size=targetsize,\n                                            batch_size=32,\n                                            class_mode='categorical')",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "training_set",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "training_set = train_datagen.flow_from_directory(train_path,\n                                                 target_size=targetsize,\n                                                 batch_size=32,\n                                                 class_mode='categorical')\ntest_set = test_datagen.flow_from_directory(valid_path,\n                                            target_size=targetsize,\n                                            batch_size=32,\n                                            class_mode='categorical')\n# Add checkpoint to save the best model during training\nfrom keras.callbacks import ModelCheckpoint",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "test_set",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "test_set = test_datagen.flow_from_directory(valid_path,\n                                            target_size=targetsize,\n                                            batch_size=32,\n                                            class_mode='categorical')\n# Add checkpoint to save the best model during training\nfrom keras.callbacks import ModelCheckpoint\ncheckpoint = ModelCheckpoint('best_model2.h5', monitor='val_accuracy', verbose=1, save_best_only=True, mode='max')\n# fit the model\n# Run the cell. It will take some time to execute\nr = model.fit(",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "checkpoint",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "checkpoint = ModelCheckpoint('best_model2.h5', monitor='val_accuracy', verbose=1, save_best_only=True, mode='max')\n# fit the model\n# Run the cell. It will take some time to execute\nr = model.fit(\n    training_set,\n    validation_data=test_set,\n    epochs=8,\n    steps_per_epoch=len(training_set),\n    validation_steps=len(test_set),\n    callbacks=[checkpoint]",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "r",
+        "kind": 5,
+        "importPath": "leaftrain",
+        "description": "leaftrain",
+        "peekOfCode": "r = model.fit(\n    training_set,\n    validation_data=test_set,\n    epochs=8,\n    steps_per_epoch=len(training_set),\n    validation_steps=len(test_set),\n    callbacks=[checkpoint]\n)\n# Save the model after training\n#model.save('tomato.h5')",
+        "detail": "leaftrain",
+        "documentation": {}
+    },
+    {
+        "label": "leafuses",
+        "kind": 2,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "def leafuses(file_path):\n    leaf_uses = {}\n    try:\n        with open(\"description/\"+file_path+\"/\"+file_path+\".txt\", 'r') as f:\n            for line in f:\n                if ':' in line:\n                    key, value = line.strip().split(':', 1)\n                    leaf_uses[key.strip()] = value.strip()\n    except FileNotFoundError:\n        print(f\"File {file_path} not found. Please ensure the file exists.\")",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "predict_leaf",
+        "kind": 2,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "def predict_leaf():\n    if not image_path:\n        result_label.config(text=\"Please select an image first!\")\n        return\n    # Load and preprocess the image\n    img = load_img(image_path, target_size=(224, 224))\n    img_array = img_to_array(img) / 255.0\n    img_array = np.expand_dims(img_array, axis=0)\n    # Get predictions\n    predictions = model.predict(img_array)",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "browse_image",
+        "kind": 2,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "def browse_image():\n    global image_path\n    image_path = filedialog.askopenfilename(\n        filetypes=[(\"Image files\", \"*.jpg;*.jpeg;*.png\")]\n    )\n    if image_path:\n        img = Image.open(image_path)\n        img = img.resize((400, 300))  # Resize to a larger size\n        img_tk = ImageTk.PhotoImage(img)\n        image_label.config(image=img_tk, width=400, height=300)  # Update label size",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "model = load_model('best_model2.h5')\nwith open('class_mapping.json', 'r') as f:\n    class_mapping = json.load(f)\nreverse_class_mapping = {v: k for k, v in class_mapping.items()}\n# Load leaf uses from text file\ndef leafuses(file_path):\n    leaf_uses = {}\n    try:\n        with open(\"description/\"+file_path+\"/\"+file_path+\".txt\", 'r') as f:\n            for line in f:",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "reverse_class_mapping",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "reverse_class_mapping = {v: k for k, v in class_mapping.items()}\n# Load leaf uses from text file\ndef leafuses(file_path):\n    leaf_uses = {}\n    try:\n        with open(\"description/\"+file_path+\"/\"+file_path+\".txt\", 'r') as f:\n            for line in f:\n                if ':' in line:\n                    key, value = line.strip().split(':', 1)\n                    leaf_uses[key.strip()] = value.strip()",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "root",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "root = tk.Tk()\nroot.title(\"Medicinal Leaf Identification Using Deep Learning\")\nroot.geometry(\"800x900\")\n# Add title header\ntitle_label = Label(\n    root, text=\"Medicinal Leaf Identification Using Deep Learning\", font=(\"Arial\", 18)\n)\ntitle_label.pack(pady=10)\n# Add image display area\nimage_label = Label(root, text=\"No image selected\", width=30, height=10, bg=\"gray\")",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "title_label",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "title_label = Label(\n    root, text=\"Medicinal Leaf Identification Using Deep Learning\", font=(\"Arial\", 18)\n)\ntitle_label.pack(pady=10)\n# Add image display area\nimage_label = Label(root, text=\"No image selected\", width=30, height=10, bg=\"gray\")\nimage_label.pack(pady=10)\n# Add Browse button\nbrowse_button = Button(root, text=\"Browse\", command=browse_image)\nbrowse_button.pack(pady=5)",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "image_label",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "image_label = Label(root, text=\"No image selected\", width=30, height=10, bg=\"gray\")\nimage_label.pack(pady=10)\n# Add Browse button\nbrowse_button = Button(root, text=\"Browse\", command=browse_image)\nbrowse_button.pack(pady=5)\n# Add Predict button\npredict_button = Button(root, text=\"Predict\", command=predict_leaf)\npredict_button.pack(pady=5)\n# Add label to display prediction results\nresult_label = Label(root, text=\"\", font=(\"Arial\", 14), fg=\"blue\")",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "browse_button",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "browse_button = Button(root, text=\"Browse\", command=browse_image)\nbrowse_button.pack(pady=5)\n# Add Predict button\npredict_button = Button(root, text=\"Predict\", command=predict_leaf)\npredict_button.pack(pady=5)\n# Add label to display prediction results\nresult_label = Label(root, text=\"\", font=(\"Arial\", 14), fg=\"blue\")\nresult_label.pack(pady=10)\n# Add text area for displaying leaf uses\ntext_area = Text(root, height=10, width=60)",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "predict_button",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "predict_button = Button(root, text=\"Predict\", command=predict_leaf)\npredict_button.pack(pady=5)\n# Add label to display prediction results\nresult_label = Label(root, text=\"\", font=(\"Arial\", 14), fg=\"blue\")\nresult_label.pack(pady=10)\n# Add text area for displaying leaf uses\ntext_area = Text(root, height=10, width=60)\ntext_area.pack(pady=10)\n# Start the Tkinter event loop\nimage_path = None",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "result_label",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "result_label = Label(root, text=\"\", font=(\"Arial\", 14), fg=\"blue\")\nresult_label.pack(pady=10)\n# Add text area for displaying leaf uses\ntext_area = Text(root, height=10, width=60)\ntext_area.pack(pady=10)\n# Start the Tkinter event loop\nimage_path = None\nroot.mainloop()",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "text_area",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "text_area = Text(root, height=10, width=60)\ntext_area.pack(pady=10)\n# Start the Tkinter event loop\nimage_path = None\nroot.mainloop()",
+        "detail": "pred",
+        "documentation": {}
+    },
+    {
+        "label": "image_path",
+        "kind": 5,
+        "importPath": "pred",
+        "description": "pred",
+        "peekOfCode": "image_path = None\nroot.mainloop()",
+        "detail": "pred",
+        "documentation": {}
+    }
+]
